@@ -1,0 +1,10 @@
+# Claude Code per-machine settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# Local test artifacts
+*.wav
